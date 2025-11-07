@@ -1,0 +1,35 @@
+.pages{
+    text-align: center;
+    margin-top: 60px;
+    margin-bottom: 20px;
+}
+
+.top-description{
+    margin-top: 70px;
+    text-align: center;
+}
+.bold{
+    font-weight: bold;
+}
+.brief-description{
+    font-size: 23px;
+}
+
+.product_title{
+    font-size: 50px;
+    font-weight: bold;
+}
+.text-wrapper{
+    padding-top: 100px;
+}
+.image-wrapper{
+    margin-bottom: 5px;
+    margin-top: 5px;
+}
+.bg-body-primary{
+    background-color: rgb(20, 20, 20);
+    
+}
+.all-page{
+    color: white;
+}
